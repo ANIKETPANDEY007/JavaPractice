@@ -1,5 +1,5 @@
 package Linked_List;
-class Node{
+ class Node{
     int val ;
     Node next ;
     Node(int val){
@@ -91,21 +91,21 @@ class SLL{ // User defined data structure.
         size -- ;
     }
 
-    void deleteAtPos(int idx) throws Error{
-        if(idx==0){
+    void deleteAtPos(int idx) throws Error {
+        if (idx == 0) {
             deleteAtHead();
             return;
         }
-        if(idx<0 || idx>size) throw new Error("Invalid index") ;
-        Node temp = head ;
-        for (int i = 1; i < idx-1; i++) {
-            temp = temp.next ;
+        if (idx < 0 || idx > size) throw new Error("Invalid index");
+        Node temp = head;
+        for (int i = 1; i < idx - 1; i++) {
+            temp = temp.next;
         }
-        if(temp.next==tail){
+        if (temp.next == tail) {
             tail = temp;
         }
-        temp.next =  temp.next.next;
-        size -- ;
+        temp.next = temp.next.next;
+        size--;
     }
 
     void size() {
